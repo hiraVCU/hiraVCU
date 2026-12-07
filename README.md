@@ -1,4 +1,12 @@
-## Hi there 👋
+## ### ### International Wedding Coordination System
+**Systems Analysis & Design | Virginia Commonwealth University | Fall 2026**
+
+Collaborated on the design of an information system to support international wedding planning and coordination as part of a semester-long client project. My contributions included defining system requirements, developing data flow diagrams and interface prototypes, conducting usability evaluations, and preparing the final system proposal and presentation.
+
+Through this project, I gained practical experience in translating business needs into system designs, applying Agile and Scrum practices, and considering accessibility, usability, and feasibility throughout the design process.
+
+**Skills:** Business Analysis · Requirements Analysis · Process Modeling · UI/UX Design · Agile/Scrum · Project Documentation
+
 
 <!--
 **hiraVCU/hiraVCU** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
