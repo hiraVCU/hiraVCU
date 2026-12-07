@@ -1,10 +1,30 @@
-## stems Analysis & Design | Virginia Commonwealth University | Fall 2026**
+## International Wedding Coordination System
 
-Collaborated on the design of an information system to support international wedding planning and coordination as part of a semester-long client project. My contributions included defining system requirements, developing data flow diagrams and interface prototypes, conducting usability evaluations, and preparing the final system proposal and presentation.
+**Systems Analysis & Design**  
+Virginia Commonwealth University | Fall 2026
 
-Through this project, I gained practical experience in translating business needs into system designs, applying Agile and Scrum practices, and considering accessibility, usability, and feasibility throughout the design process.
+### Project Overview
 
-**Skills:** Business Analysis · Requirements Analysis · Process Modeling · UI/UX Design · Agile/Scrum · Project Documentation
+Collaborated on the design of an information system to support
+international wedding planning and coordination as part of a
+semester-long client project.
+
+### Key Contributions
+
+- Defined and documented system requirements.
+- Developed data flow diagrams and user interface prototypes.
+- Conducted usability evaluations to improve interface design.
+- Prepared the final system proposal and client-facing presentation.
+- Applied Agile and Scrum practices throughout the project.
+
+### Skills & Learning Outcomes
+
+Gained practical experience in translating business needs into
+system designs while considering accessibility, usability,
+and feasibility throughout the design process.
+
+`Business Analysis` `Requirements Analysis` `Process Modeling`
+`UI/UX Design` `Agile/Scrum` `Project Documentation`
 
 
 <!--
