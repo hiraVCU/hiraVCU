@@ -1,5 +1,4 @@
-International Wedding Coordination System
-**Systems Analysis & Design | Virginia Commonwealth University | Fall 2026**
+## stems Analysis & Design | Virginia Commonwealth University | Fall 2026**
 
 Collaborated on the design of an information system to support international wedding planning and coordination as part of a semester-long client project. My contributions included defining system requirements, developing data flow diagrams and interface prototypes, conducting usability evaluations, and preparing the final system proposal and presentation.
 
